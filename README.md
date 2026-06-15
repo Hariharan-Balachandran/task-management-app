@@ -94,7 +94,7 @@ DB_USER=root
 
 DB_PASSWORD=your_password
 
-DB_NAME=taskmanagerdb
+DB_NAME=taskdb
 
 Run backend server:
 
