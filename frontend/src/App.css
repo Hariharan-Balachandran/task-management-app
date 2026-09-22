@@ -90,7 +90,7 @@ button:hover {
 /* task card */
 .task-card {
   display: flex;
-  justify-content: space-between; /* ✅ align left & right */
+  justify-content: space-between; 
   align-items: center;
   gap: 10px;
   background: white;
@@ -152,4 +152,69 @@ button:hover {
   color: red;
   font-size: 12px;
   margin-left: 6px;
+}
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .sidebar {
+    width: 180px;
+    padding: 15px;
+  }
+
+  .main {
+    padding: 20px;
+  }
+
+  .task-list {
+    max-width: 100%;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .app-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .sidebar {
+    width: auto;
+    padding: 15px;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+    margin-right: 5px;
+  }
+
+  .main {
+    padding: 15px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .task-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-actions {
+    width: 100%;
+  }
 }
